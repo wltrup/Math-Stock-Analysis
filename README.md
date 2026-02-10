@@ -1,6 +1,6 @@
 # Stock Analysis
 
-An essay trying to determine at what share price point a stock should be sold in order to avoid a net loss due to multiple buying and/or selling events and their transaction fees.
+An essay trying to determine at what price point stock shares should be sold in order to avoid a net loss due to multiple buying and/or selling events and their transaction fees.
 
 Originally written on March 15, 2023.
 
